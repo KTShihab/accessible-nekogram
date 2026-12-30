@@ -19,5 +19,5 @@ After that, updates arrive by themselves: SandFly checks installed scripts once 
 - SandFly script API version 7 or newer.
 - Nekogram (`tw.nekomimi.nekogram`) installed.
 
-**Version:** 1.1
+**Version:** 1.2
 **Author:** Shihabudheen K.T
